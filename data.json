@@ -3,7 +3,7 @@
   "Brieuc": "En compétition",
   "Cameron": "Non qualifié",
   "Félix": "En compétition",
-  "Isabella": "En compétition",
+  "Isabella": "À venir",
   "Kylian": "En compétition",
   "Leeloo": "Qualifiée",
   "Maud": "Non qualifiée",
@@ -128,10 +128,32 @@
    ],
    "wiki": [],
    "invites": []
+  },
+  {
+   "num": 9,
+   "nomines": [],
+   "sauve": [],
+   "elimine": [],
+   "abandon": [],
+   "immunise": [],
+   "top3": [],
+   "finalistes": [],
+   "gagnant": [],
+   "chansons": [
+    {
+     "eleves": [
+      "Isabella"
+     ],
+     "titre": "À venir",
+     "artiste": ""
+    }
+   ],
+   "wiki": [],
+   "invites": []
   }
  ],
  "calendrier": [],
  "actusAuto": [],
  "source": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy",
- "maj": "2026-11-28T23:35:27+00:00"
+ "maj": "2026-12-03T14:37:24+00:00"
 }
